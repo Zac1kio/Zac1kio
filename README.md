@@ -1,9 +1,1 @@
-- 👋 Hi, I’m Zack
-- 👀 UI Design
-- 🌱 I’m currently learning LUA
-- 🦤 @ZackIIX
-
-<!---
-Zac1kio/Zac1kio is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center"><img src="./assets/poster.svg?v=c276bf2d15" width="100%" alt="zack. game + product designer, mostly on Roblox"><a href="https://zck.gg"><img src="./assets/link-site.svg?v=455e92e353" width="33.33%" alt="zck.gg"></a><a href="https://akio.gg"><img src="./assets/link-akio.svg?v=7370aed188" width="33.33%" alt="akio.gg"></a><a href="https://x.com/Zac1kio"><img src="./assets/link-x.svg?v=caf35c412e" width="33.33%" alt="@Zac1kio"></a></p>
