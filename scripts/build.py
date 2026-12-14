@@ -27,9 +27,9 @@ FONTS = ROOT / "fonts"
 # ── CONTENT ──────────────────────────────────────────────────────────────────
 NAME = "zack."
 HANDLE = "Zac1kio"
-TITLE = "# ZACK // GAME + PRODUCT DESIGN"
+TITLE = "# ZACK // PROGRAMMER + UI/UX"
 SUBTITLE = "EXPERIENCE > APPEARANCE [VOL.1] |"
-TAG = "GAME FEEL"
+TAG = "CODE + UI/UX"
 CONFIG = [
     "[ZAC1KIO] /* KUWAIT · UTC+3 */ = {",
     "FOUNDER: 'AKIO.GG'",
@@ -40,7 +40,7 @@ WORDS = ("roblox.", "ui/ux.")
 VERTICAL = "experience before appearance ∞"
 PARAMS = [
     ("STATUS", "shipping roblox games", "NOW"),
-    ("CRAFT", "game feel + ui/ux", "FOCUS"),
+    ("CRAFT", "code + ui/ux", "FOCUS"),
     ("STACK", "luau · rojo · ts · figma", "TOOLS"),
 ]
 LINKS = [  # (file id, label, url)
@@ -275,7 +275,7 @@ def ascii_frame(cols=58, rows=12):
 
 def poster() -> str:
     rng = random.Random(11)
-    label = (f"Zack ({HANDLE}): game and product designer in Kuwait, mostly on Roblox. "
+    label = (f"Zack ({HANDLE}): programmer and UI/UX designer in Kuwait, mostly on Roblox. "
              "Founder of Akio.gg, co-founder of SØRA Interactive, also Blob. Tools.")
     d = Doc(W, H, label)
     d.css.append(CSS)
@@ -351,7 +351,7 @@ def poster() -> str:
     tw = d.measure(TAG, MONO, 15) + 12
     d.add(f'<rect x="{n(tx)}" y="83.5" width="{n(tw)}" height="23" fill="{BLUE}" stroke="{WHITE}"/>')
     d.add(d.text(tx + 6, 100, TAG, MONO, 15, WHITE))
-    d.add(d.text(tx + 6, 124, "GF07", MONO, 10, SOFT, knock=2))
+    d.add(d.text(tx + 6, 124, "CX07", MONO, 10, SOFT, knock=2))
     d.add(f'<path d="M{n(tx + tw)} 95.5H{ax - 40}L{ax} {ay}" stroke="{WHITE}" stroke-opacity=".85" fill="none"/>')
 
     # ── top right ──
@@ -423,7 +423,7 @@ def main():
         return f'<img src="./assets/{name}.svg?v={ver[name]}" width="{width}" alt="{esc(alt)}">'
 
     links = "".join(f'<a href="{url}">{img(f"link-{key}", "33.33%", label)}</a>' for key, label, url in LINKS)
-    readme = (f'<p align="center">{img("poster", "100%", "zack. game + product designer, mostly on Roblox")}'
+    readme = (f'<p align="center">{img("poster", "100%", "zack. programmer + UI/UX, mostly on Roblox")}'
               f'{links}</p>\n')
     (ROOT / "README.md").write_text(readme, encoding="utf-8")
     for name in files:
